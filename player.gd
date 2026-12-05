@@ -29,4 +29,5 @@ func _physics_process(delta: float) -> void:
 
 	move_and_slide()
 	if global_position.y <= -500:
+		$"../CanvasLayer".visible = true
 		get_tree().paused = true
